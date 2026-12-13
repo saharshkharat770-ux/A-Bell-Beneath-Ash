@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>A Bell Beneath Ash</title>
+  <meta name="description" content="A dark-fantasy 2D action Metroidvania set in the drowned coastal kingdom of Lorn Vale." />
+  <script async src="https://sdk.crazygames.com/crazygames-sdk-v3.js"></script>
+  <!--DEV_ROOT_REDIRECT_START-->
+  <script>
+    window.__abbaToDist = function () {
+      if (window.__ABBA_BOOTED__ || window.__ABBA_REDIRECTING__) return;
+      window.__ABBA_REDIRECTING__ = true;
+      var p = window.location.pathname || '/';
+      var base = p.endsWith('/') ? p : p.replace(/\/index\.html?$/i, '/');
+      if (base === p && !/\/$/.test(p)) base = p + '/';
+      var target = base + 'dist/index.html' + (window.location.search || '') + (window.location.hash || '');
+      try {
+        window.location.replace(target);
+      } catch (e) {
+        window.location.href = target;
+      }
+    };
+  </script>
+  <!--DEV_ROOT_REDIRECT_END-->
+</head>
+<body>
+  <div id="app-shell">
+    <div id="game-stage">
+      <div id="game-container"></div>
+      <div id="ui-overlay" aria-live="polite"></div>
+    </div>
+  </div>
+  <script type="module" src="./src/main.ts" onerror="window.__abbaToDist && window.__abbaToDist()"></script>
+  <!--DEV_ROOT_REDIRECT_START-->
+  <script>
+    setTimeout(function () {
+      if (!window.__ABBA_BOOTED__ && window.__abbaToDist) {
+        window.__abbaToDist();
+      }
+    }, 600);
+  </script>
+  <!--DEV_ROOT_REDIRECT_END-->
+</body>
+</html>

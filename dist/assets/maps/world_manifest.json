@@ -1,0 +1,1113 @@
+{
+  "quay_01_washed_shore": {
+    "id": "quay_01_washed_shore",
+    "title": "The Washed Shore",
+    "region": "quay",
+    "width": 1088,
+    "height": 384,
+    "mapPos": [
+      0,
+      2
+    ],
+    "exits": [
+      {
+        "side": "right",
+        "target": "quay_02_drowned_lane",
+        "spawn": "left"
+      }
+    ],
+    "hasShrine": false,
+    "shrineId": null,
+    "bossId": null,
+    "abilityAltar": null,
+    "isHub": false
+  },
+  "quay_02_drowned_lane": {
+    "id": "quay_02_drowned_lane",
+    "title": "Drowned Lane",
+    "region": "quay",
+    "width": 1152,
+    "height": 384,
+    "mapPos": [
+      1,
+      2
+    ],
+    "exits": [
+      {
+        "side": "left",
+        "target": "quay_01_washed_shore",
+        "spawn": "right"
+      },
+      {
+        "side": "right",
+        "target": "quay_03_lantern_house",
+        "spawn": "left"
+      }
+    ],
+    "hasShrine": false,
+    "shrineId": null,
+    "bossId": null,
+    "abilityAltar": null,
+    "isHub": false
+  },
+  "quay_03_lantern_house": {
+    "id": "quay_03_lantern_house",
+    "title": "Lantern House (Sanctuary)",
+    "region": "quay",
+    "width": 960,
+    "height": 384,
+    "mapPos": [
+      2,
+      2
+    ],
+    "exits": [
+      {
+        "side": "left",
+        "target": "quay_02_drowned_lane",
+        "spawn": "right"
+      },
+      {
+        "side": "right",
+        "target": "quay_04_bell_gallows",
+        "spawn": "left"
+      },
+      {
+        "side": "down",
+        "target": "quay_07_ferry_lock",
+        "spawn": "up",
+        "gate": "shortcut_quay_ferry"
+      }
+    ],
+    "hasShrine": true,
+    "shrineId": "shrine_lantern_house",
+    "bossId": null,
+    "abilityAltar": null,
+    "isHub": true
+  },
+  "quay_04_bell_gallows": {
+    "id": "quay_04_bell_gallows",
+    "title": "The Bell Gallows",
+    "region": "quay",
+    "width": 1184,
+    "height": 416,
+    "mapPos": [
+      3,
+      2
+    ],
+    "exits": [
+      {
+        "side": "left",
+        "target": "quay_03_lantern_house",
+        "spawn": "right"
+      },
+      {
+        "side": "right",
+        "target": "quay_05_seawall_viaduct",
+        "spawn": "left"
+      },
+      {
+        "side": "up",
+        "target": "quay_06_procession_pier",
+        "spawn": "down"
+      }
+    ],
+    "hasShrine": false,
+    "shrineId": null,
+    "bossId": null,
+    "abilityAltar": null,
+    "isHub": false
+  },
+  "quay_05_seawall_viaduct": {
+    "id": "quay_05_seawall_viaduct",
+    "title": "Seawall Viaduct",
+    "region": "quay",
+    "width": 1248,
+    "height": 448,
+    "mapPos": [
+      4,
+      2
+    ],
+    "exits": [
+      {
+        "side": "left",
+        "target": "quay_04_bell_gallows",
+        "spawn": "right"
+      },
+      {
+        "side": "down",
+        "target": "quay_07_ferry_lock",
+        "spawn": "left"
+      },
+      {
+        "side": "right",
+        "target": "cinder_01_slag_gate",
+        "spawn": "left",
+        "requires": "cinderstep"
+      },
+      {
+        "side": "up",
+        "target": "cinder_07_ash_conduit",
+        "spawn": "down",
+        "requires": "tidegrip"
+      }
+    ],
+    "hasShrine": true,
+    "shrineId": "shrine_seawall",
+    "bossId": null,
+    "abilityAltar": null,
+    "isHub": false
+  },
+  "quay_06_procession_pier": {
+    "id": "quay_06_procession_pier",
+    "title": "Procession Pier",
+    "region": "quay",
+    "width": 1088,
+    "height": 384,
+    "mapPos": [
+      3,
+      1
+    ],
+    "exits": [
+      {
+        "side": "down",
+        "target": "quay_04_bell_gallows",
+        "spawn": "up"
+      }
+    ],
+    "hasShrine": false,
+    "shrineId": null,
+    "bossId": null,
+    "abilityAltar": null,
+    "isHub": false
+  },
+  "quay_07_ferry_lock": {
+    "id": "quay_07_ferry_lock",
+    "title": "The Ferry Lock",
+    "region": "quay",
+    "width": 1056,
+    "height": 384,
+    "mapPos": [
+      4,
+      3
+    ],
+    "exits": [
+      {
+        "side": "left",
+        "target": "quay_05_seawall_viaduct",
+        "spawn": "down"
+      },
+      {
+        "side": "up",
+        "target": "quay_03_lantern_house",
+        "spawn": "down",
+        "gate": "shortcut_quay_ferry"
+      },
+      {
+        "side": "right",
+        "target": "quay_08_broken_breakwater",
+        "spawn": "left"
+      }
+    ],
+    "hasShrine": true,
+    "shrineId": "shrine_ferry_lock",
+    "bossId": null,
+    "abilityAltar": null,
+    "isHub": false
+  },
+  "quay_08_broken_breakwater": {
+    "id": "quay_08_broken_breakwater",
+    "title": "Broken Breakwater",
+    "region": "quay",
+    "width": 1024,
+    "height": 384,
+    "mapPos": [
+      5,
+      3
+    ],
+    "exits": [
+      {
+        "side": "left",
+        "target": "quay_07_ferry_lock",
+        "spawn": "right"
+      }
+    ],
+    "hasShrine": false,
+    "shrineId": null,
+    "bossId": "ferryman",
+    "abilityAltar": null,
+    "isHub": false
+  },
+  "cinder_01_slag_gate": {
+    "id": "cinder_01_slag_gate",
+    "title": "The Slag Gate",
+    "region": "cinder",
+    "width": 1152,
+    "height": 384,
+    "mapPos": [
+      5,
+      2
+    ],
+    "exits": [
+      {
+        "side": "left",
+        "target": "quay_05_seawall_viaduct",
+        "spawn": "right"
+      },
+      {
+        "side": "right",
+        "target": "cinder_02_smelting_nave",
+        "spawn": "left"
+      }
+    ],
+    "hasShrine": false,
+    "shrineId": null,
+    "bossId": null,
+    "abilityAltar": null,
+    "isHub": false
+  },
+  "cinder_02_smelting_nave": {
+    "id": "cinder_02_smelting_nave",
+    "title": "Smelting Nave",
+    "region": "cinder",
+    "width": 1216,
+    "height": 416,
+    "mapPos": [
+      6,
+      2
+    ],
+    "exits": [
+      {
+        "side": "left",
+        "target": "cinder_01_slag_gate",
+        "spawn": "right"
+      },
+      {
+        "side": "right",
+        "target": "cinder_03_chain_hoist",
+        "spawn": "left"
+      },
+      {
+        "side": "up",
+        "target": "cinder_04_foundry_workshop",
+        "spawn": "down"
+      }
+    ],
+    "hasShrine": false,
+    "shrineId": null,
+    "bossId": null,
+    "abilityAltar": null,
+    "isHub": false
+  },
+  "cinder_03_chain_hoist": {
+    "id": "cinder_03_chain_hoist",
+    "title": "Chain Hoist",
+    "region": "cinder",
+    "width": 1120,
+    "height": 416,
+    "mapPos": [
+      7,
+      2
+    ],
+    "exits": [
+      {
+        "side": "left",
+        "target": "cinder_02_smelting_nave",
+        "spawn": "right"
+      },
+      {
+        "side": "right",
+        "target": "cinder_05_crucible_span",
+        "spawn": "left"
+      }
+    ],
+    "hasShrine": false,
+    "shrineId": null,
+    "bossId": null,
+    "abilityAltar": null,
+    "isHub": false
+  },
+  "cinder_04_foundry_workshop": {
+    "id": "cinder_04_foundry_workshop",
+    "title": "Abandoned Workshop",
+    "region": "cinder",
+    "width": 1024,
+    "height": 384,
+    "mapPos": [
+      6,
+      1
+    ],
+    "exits": [
+      {
+        "side": "down",
+        "target": "cinder_02_smelting_nave",
+        "spawn": "up"
+      },
+      {
+        "side": "right",
+        "target": "cinder_06_bellows_vault",
+        "spawn": "left"
+      }
+    ],
+    "hasShrine": true,
+    "shrineId": "shrine_workshop",
+    "bossId": null,
+    "abilityAltar": null,
+    "isHub": false
+  },
+  "cinder_05_crucible_span": {
+    "id": "cinder_05_crucible_span",
+    "title": "Crucible Span",
+    "region": "cinder",
+    "width": 1248,
+    "height": 416,
+    "mapPos": [
+      8,
+      2
+    ],
+    "exits": [
+      {
+        "side": "left",
+        "target": "cinder_03_chain_hoist",
+        "spawn": "right"
+      },
+      {
+        "side": "down",
+        "target": "cinder_07_ash_conduit",
+        "spawn": "up",
+        "requires": "bellfall"
+      },
+      {
+        "side": "right",
+        "target": "cinder_08_kiln_heart",
+        "spawn": "left"
+      }
+    ],
+    "hasShrine": false,
+    "shrineId": null,
+    "bossId": null,
+    "abilityAltar": null,
+    "isHub": false
+  },
+  "cinder_06_bellows_vault": {
+    "id": "cinder_06_bellows_vault",
+    "title": "Bellows Vault",
+    "region": "cinder",
+    "width": 1088,
+    "height": 416,
+    "mapPos": [
+      7,
+      1
+    ],
+    "exits": [
+      {
+        "side": "left",
+        "target": "cinder_04_foundry_workshop",
+        "spawn": "right"
+      }
+    ],
+    "hasShrine": false,
+    "shrineId": null,
+    "bossId": null,
+    "abilityAltar": "tidegrip",
+    "isHub": false
+  },
+  "cinder_07_ash_conduit": {
+    "id": "cinder_07_ash_conduit",
+    "title": "Ash Conduit",
+    "region": "cinder",
+    "width": 1152,
+    "height": 384,
+    "mapPos": [
+      8,
+      3
+    ],
+    "exits": [
+      {
+        "side": "up",
+        "target": "cinder_05_crucible_span",
+        "spawn": "down"
+      },
+      {
+        "side": "down",
+        "target": "quay_05_seawall_viaduct",
+        "spawn": "up",
+        "requires": "tidegrip"
+      },
+      {
+        "side": "right",
+        "target": "orchard_01_ash_threshold",
+        "spawn": "left",
+        "requires": "tidegrip"
+      }
+    ],
+    "hasShrine": true,
+    "shrineId": "shrine_ash_conduit",
+    "bossId": null,
+    "abilityAltar": null,
+    "isHub": false
+  },
+  "cinder_08_kiln_heart": {
+    "id": "cinder_08_kiln_heart",
+    "title": "The Kiln Heart",
+    "region": "cinder",
+    "width": 1056,
+    "height": 384,
+    "mapPos": [
+      9,
+      2
+    ],
+    "exits": [
+      {
+        "side": "left",
+        "target": "cinder_05_crucible_span",
+        "spawn": "right"
+      },
+      {
+        "side": "right",
+        "target": "orchard_01_ash_threshold",
+        "spawn": "left"
+      }
+    ],
+    "hasShrine": false,
+    "shrineId": null,
+    "bossId": "brass_widow",
+    "abilityAltar": null,
+    "isHub": false
+  },
+  "orchard_01_ash_threshold": {
+    "id": "orchard_01_ash_threshold",
+    "title": "The Ash Threshold",
+    "region": "orchard",
+    "width": 1152,
+    "height": 384,
+    "mapPos": [
+      10,
+      2
+    ],
+    "exits": [
+      {
+        "side": "left",
+        "target": "cinder_08_kiln_heart",
+        "spawn": "right"
+      },
+      {
+        "side": "right",
+        "target": "orchard_02_statue_glade",
+        "spawn": "left"
+      }
+    ],
+    "hasShrine": false,
+    "shrineId": null,
+    "bossId": null,
+    "abilityAltar": null,
+    "isHub": false
+  },
+  "orchard_02_statue_glade": {
+    "id": "orchard_02_statue_glade",
+    "title": "Glade of the Faceless",
+    "region": "orchard",
+    "width": 1152,
+    "height": 416,
+    "mapPos": [
+      11,
+      2
+    ],
+    "exits": [
+      {
+        "side": "left",
+        "target": "orchard_01_ash_threshold",
+        "spawn": "right"
+      },
+      {
+        "side": "right",
+        "target": "orchard_03_buried_cottages",
+        "spawn": "left"
+      },
+      {
+        "side": "up",
+        "target": "orchard_04_weeping_trellis",
+        "spawn": "down"
+      },
+      {
+        "side": "down",
+        "target": "orchard_06_thorn_sanctum",
+        "spawn": "up",
+        "gate": "shortcut_orchard"
+      }
+    ],
+    "hasShrine": true,
+    "shrineId": "shrine_statue_glade",
+    "bossId": null,
+    "abilityAltar": null,
+    "isHub": false
+  },
+  "orchard_03_buried_cottages": {
+    "id": "orchard_03_buried_cottages",
+    "title": "Buried Cottages",
+    "region": "orchard",
+    "width": 1216,
+    "height": 416,
+    "mapPos": [
+      12,
+      2
+    ],
+    "exits": [
+      {
+        "side": "left",
+        "target": "orchard_02_statue_glade",
+        "spawn": "right"
+      },
+      {
+        "side": "right",
+        "target": "orchard_05_silent_cloister",
+        "spawn": "left"
+      }
+    ],
+    "hasShrine": false,
+    "shrineId": null,
+    "bossId": null,
+    "abilityAltar": null,
+    "isHub": false
+  },
+  "orchard_04_weeping_trellis": {
+    "id": "orchard_04_weeping_trellis",
+    "title": "Weeping Trellis",
+    "region": "orchard",
+    "width": 1088,
+    "height": 448,
+    "mapPos": [
+      11,
+      1
+    ],
+    "exits": [
+      {
+        "side": "down",
+        "target": "orchard_02_statue_glade",
+        "spawn": "up"
+      }
+    ],
+    "hasShrine": false,
+    "shrineId": null,
+    "bossId": null,
+    "abilityAltar": "echo_sight",
+    "isHub": false
+  },
+  "orchard_05_silent_cloister": {
+    "id": "orchard_05_silent_cloister",
+    "title": "Silent Cloister",
+    "region": "orchard",
+    "width": 1184,
+    "height": 384,
+    "mapPos": [
+      13,
+      2
+    ],
+    "exits": [
+      {
+        "side": "left",
+        "target": "orchard_03_buried_cottages",
+        "spawn": "right"
+      },
+      {
+        "side": "down",
+        "target": "orchard_06_thorn_sanctum",
+        "spawn": "right"
+      }
+    ],
+    "hasShrine": false,
+    "shrineId": null,
+    "bossId": null,
+    "abilityAltar": null,
+    "isHub": false
+  },
+  "orchard_06_thorn_sanctum": {
+    "id": "orchard_06_thorn_sanctum",
+    "title": "Thorn Sanctum",
+    "region": "orchard",
+    "width": 1216,
+    "height": 384,
+    "mapPos": [
+      12,
+      3
+    ],
+    "exits": [
+      {
+        "side": "right",
+        "target": "orchard_05_silent_cloister",
+        "spawn": "down"
+      },
+      {
+        "side": "up",
+        "target": "orchard_02_statue_glade",
+        "spawn": "down",
+        "gate": "shortcut_orchard"
+      },
+      {
+        "side": "left",
+        "target": "orchard_07_ossuary_bough",
+        "spawn": "right"
+      }
+    ],
+    "hasShrine": true,
+    "shrineId": "shrine_thorn_sanctum",
+    "bossId": "hollow_penitent",
+    "abilityAltar": null,
+    "isHub": false
+  },
+  "orchard_07_ossuary_bough": {
+    "id": "orchard_07_ossuary_bough",
+    "title": "Ossuary Bough",
+    "region": "orchard",
+    "width": 1056,
+    "height": 384,
+    "mapPos": [
+      11,
+      3
+    ],
+    "exits": [
+      {
+        "side": "right",
+        "target": "orchard_06_thorn_sanctum",
+        "spawn": "left"
+      },
+      {
+        "side": "down",
+        "target": "archive_01_drowned_stair",
+        "spawn": "up"
+      }
+    ],
+    "hasShrine": false,
+    "shrineId": null,
+    "bossId": "thorn_shepherd",
+    "abilityAltar": null,
+    "isHub": false
+  },
+  "archive_01_drowned_stair": {
+    "id": "archive_01_drowned_stair",
+    "title": "Drowned Stair",
+    "region": "archive",
+    "width": 1088,
+    "height": 416,
+    "mapPos": [
+      11,
+      4
+    ],
+    "exits": [
+      {
+        "side": "up",
+        "target": "orchard_07_ossuary_bough",
+        "spawn": "down"
+      },
+      {
+        "side": "right",
+        "target": "archive_02_scriptorium_aisle",
+        "spawn": "left"
+      }
+    ],
+    "hasShrine": false,
+    "shrineId": null,
+    "bossId": null,
+    "abilityAltar": null,
+    "isHub": false
+  },
+  "archive_02_scriptorium_aisle": {
+    "id": "archive_02_scriptorium_aisle",
+    "title": "Scriptorium Aisle",
+    "region": "archive",
+    "width": 1184,
+    "height": 384,
+    "mapPos": [
+      12,
+      4
+    ],
+    "exits": [
+      {
+        "side": "left",
+        "target": "archive_01_drowned_stair",
+        "spawn": "right"
+      },
+      {
+        "side": "right",
+        "target": "archive_03_forgotten_gallery",
+        "spawn": "left"
+      },
+      {
+        "side": "down",
+        "target": "archive_05_echo_cistern",
+        "spawn": "up",
+        "requires": "bellfall"
+      }
+    ],
+    "hasShrine": true,
+    "shrineId": "shrine_scriptorium",
+    "bossId": null,
+    "abilityAltar": null,
+    "isHub": false
+  },
+  "archive_03_forgotten_gallery": {
+    "id": "archive_03_forgotten_gallery",
+    "title": "Forgotten Gallery",
+    "region": "archive",
+    "width": 1184,
+    "height": 384,
+    "mapPos": [
+      13,
+      4
+    ],
+    "exits": [
+      {
+        "side": "left",
+        "target": "archive_02_scriptorium_aisle",
+        "spawn": "right"
+      },
+      {
+        "side": "up",
+        "target": "archive_04_glass_reliquary",
+        "spawn": "down"
+      },
+      {
+        "side": "right",
+        "target": "archive_06_catalog_bridge",
+        "spawn": "left"
+      }
+    ],
+    "hasShrine": false,
+    "shrineId": null,
+    "bossId": null,
+    "abilityAltar": null,
+    "isHub": false
+  },
+  "archive_04_glass_reliquary": {
+    "id": "archive_04_glass_reliquary",
+    "title": "Glass Reliquary",
+    "region": "archive",
+    "width": 1056,
+    "height": 416,
+    "mapPos": [
+      13,
+      3
+    ],
+    "exits": [
+      {
+        "side": "down",
+        "target": "archive_03_forgotten_gallery",
+        "spawn": "up"
+      }
+    ],
+    "hasShrine": false,
+    "shrineId": null,
+    "bossId": null,
+    "abilityAltar": "bellfall",
+    "isHub": false
+  },
+  "archive_05_echo_cistern": {
+    "id": "archive_05_echo_cistern",
+    "title": "The Echo Cistern",
+    "region": "archive",
+    "width": 1184,
+    "height": 384,
+    "mapPos": [
+      12,
+      5
+    ],
+    "exits": [
+      {
+        "side": "up",
+        "target": "archive_02_scriptorium_aisle",
+        "spawn": "down"
+      }
+    ],
+    "hasShrine": false,
+    "shrineId": null,
+    "bossId": "unnamed_chorister",
+    "abilityAltar": null,
+    "isHub": false
+  },
+  "archive_06_catalog_bridge": {
+    "id": "archive_06_catalog_bridge",
+    "title": "Catalog Bridge",
+    "region": "archive",
+    "width": 1216,
+    "height": 384,
+    "mapPos": [
+      14,
+      4
+    ],
+    "exits": [
+      {
+        "side": "left",
+        "target": "archive_03_forgotten_gallery",
+        "spawn": "right"
+      },
+      {
+        "side": "right",
+        "target": "archive_07_rotunda_of_names",
+        "spawn": "left"
+      }
+    ],
+    "hasShrine": true,
+    "shrineId": "shrine_catalog",
+    "bossId": null,
+    "abilityAltar": null,
+    "isHub": false
+  },
+  "archive_07_rotunda_of_names": {
+    "id": "archive_07_rotunda_of_names",
+    "title": "Rotunda of Names",
+    "region": "archive",
+    "width": 1056,
+    "height": 384,
+    "mapPos": [
+      15,
+      4
+    ],
+    "exits": [
+      {
+        "side": "left",
+        "target": "archive_06_catalog_bridge",
+        "spawn": "right"
+      },
+      {
+        "side": "up",
+        "target": "belfry_01_basilica_steps",
+        "spawn": "down"
+      }
+    ],
+    "hasShrine": false,
+    "shrineId": null,
+    "bossId": "pale_archivist",
+    "abilityAltar": null,
+    "isHub": false
+  },
+  "belfry_01_basilica_steps": {
+    "id": "belfry_01_basilica_steps",
+    "title": "Basilica Steps",
+    "region": "belfry",
+    "width": 1184,
+    "height": 448,
+    "mapPos": [
+      15,
+      3
+    ],
+    "exits": [
+      {
+        "side": "down",
+        "target": "archive_07_rotunda_of_names",
+        "spawn": "up"
+      },
+      {
+        "side": "right",
+        "target": "belfry_02_broken_chimes",
+        "spawn": "left"
+      },
+      {
+        "side": "up",
+        "target": "belfry_03_pendulum_shaft",
+        "spawn": "down",
+        "gate": "shortcut_belfry"
+      }
+    ],
+    "hasShrine": false,
+    "shrineId": null,
+    "bossId": null,
+    "abilityAltar": null,
+    "isHub": false
+  },
+  "belfry_02_broken_chimes": {
+    "id": "belfry_02_broken_chimes",
+    "title": "Broken Chimes",
+    "region": "belfry",
+    "width": 1216,
+    "height": 416,
+    "mapPos": [
+      16,
+      3
+    ],
+    "exits": [
+      {
+        "side": "left",
+        "target": "belfry_01_basilica_steps",
+        "spawn": "right"
+      },
+      {
+        "side": "up",
+        "target": "belfry_03_pendulum_shaft",
+        "spawn": "right"
+      }
+    ],
+    "hasShrine": true,
+    "shrineId": "shrine_chimes",
+    "bossId": null,
+    "abilityAltar": null,
+    "isHub": false
+  },
+  "belfry_03_pendulum_shaft": {
+    "id": "belfry_03_pendulum_shaft",
+    "title": "Pendulum Shaft",
+    "region": "belfry",
+    "width": 1120,
+    "height": 448,
+    "mapPos": [
+      16,
+      2
+    ],
+    "exits": [
+      {
+        "side": "right",
+        "target": "belfry_02_broken_chimes",
+        "spawn": "up"
+      },
+      {
+        "side": "down",
+        "target": "belfry_01_basilica_steps",
+        "spawn": "up",
+        "gate": "shortcut_belfry"
+      },
+      {
+        "side": "left",
+        "target": "belfry_04_keeper_vestry",
+        "spawn": "right"
+      }
+    ],
+    "hasShrine": false,
+    "shrineId": null,
+    "bossId": null,
+    "abilityAltar": null,
+    "isHub": false
+  },
+  "belfry_04_keeper_vestry": {
+    "id": "belfry_04_keeper_vestry",
+    "title": "Keeper's Vestry",
+    "region": "belfry",
+    "width": 1184,
+    "height": 384,
+    "mapPos": [
+      15,
+      2
+    ],
+    "exits": [
+      {
+        "side": "right",
+        "target": "belfry_03_pendulum_shaft",
+        "spawn": "left"
+      },
+      {
+        "side": "left",
+        "target": "belfry_05_nave_of_hours",
+        "spawn": "right"
+      }
+    ],
+    "hasShrine": true,
+    "shrineId": "shrine_vestry",
+    "bossId": null,
+    "abilityAltar": null,
+    "isHub": false
+  },
+  "belfry_05_nave_of_hours": {
+    "id": "belfry_05_nave_of_hours",
+    "title": "Nave of Hours",
+    "region": "belfry",
+    "width": 1216,
+    "height": 384,
+    "mapPos": [
+      14,
+      2
+    ],
+    "exits": [
+      {
+        "side": "right",
+        "target": "belfry_04_keeper_vestry",
+        "spawn": "left"
+      },
+      {
+        "side": "left",
+        "target": "belfry_06_registrar_throne",
+        "spawn": "right"
+      }
+    ],
+    "hasShrine": false,
+    "shrineId": null,
+    "bossId": null,
+    "abilityAltar": null,
+    "isHub": false
+  },
+  "belfry_06_registrar_throne": {
+    "id": "belfry_06_registrar_throne",
+    "title": "The Registrar's Dais",
+    "region": "belfry",
+    "width": 1088,
+    "height": 384,
+    "mapPos": [
+      14,
+      1
+    ],
+    "exits": [
+      {
+        "side": "right",
+        "target": "belfry_05_nave_of_hours",
+        "spawn": "left"
+      },
+      {
+        "side": "down",
+        "target": "belfry_07_buried_bell_heart",
+        "spawn": "up"
+      }
+    ],
+    "hasShrine": false,
+    "shrineId": null,
+    "bossId": "registrar",
+    "abilityAltar": null,
+    "isHub": false
+  },
+  "belfry_07_buried_bell_heart": {
+    "id": "belfry_07_buried_bell_heart",
+    "title": "Heart of The First Bell",
+    "region": "belfry",
+    "width": 1088,
+    "height": 416,
+    "mapPos": [
+      15,
+      1
+    ],
+    "exits": [
+      {
+        "side": "up",
+        "target": "belfry_06_registrar_throne",
+        "spawn": "down"
+      },
+      {
+        "side": "right",
+        "target": "belfry_08_dawn_promontory",
+        "spawn": "left"
+      }
+    ],
+    "hasShrine": false,
+    "shrineId": null,
+    "bossId": "first_listener",
+    "abilityAltar": null,
+    "isHub": false
+  },
+  "belfry_08_dawn_promontory": {
+    "id": "belfry_08_dawn_promontory",
+    "title": "The Dawn Promontory",
+    "region": "belfry",
+    "width": 960,
+    "height": 384,
+    "mapPos": [
+      16,
+      1
+    ],
+    "exits": [
+      {
+        "side": "left",
+        "target": "belfry_07_buried_bell_heart",
+        "spawn": "right"
+      }
+    ],
+    "hasShrine": false,
+    "shrineId": null,
+    "bossId": null,
+    "abilityAltar": null,
+    "isHub": false
+  }
+}

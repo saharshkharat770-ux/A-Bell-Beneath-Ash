@@ -1,0 +1,42 @@
+{
+  "name": "a-bell-beneath-ash",
+  "version": "1.0.0",
+  "description": "A Bell Beneath Ash — Original 2D dark-fantasy action Metroidvania built with TypeScript, Phaser 4.3.0, and HTML5.",
+  "main": "src/main.ts",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "play": "node tools/play_local.mjs",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --port 4173",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:unit": "vitest run",
+    "test:e2e": "playwright test",
+    "art:build": "python tools/art_gen/build_all.py",
+    "world:build": "python tools/world_gen/build_world.py",
+    "package:crazygames": "powershell -ExecutionPolicy Bypass -File tools/package_crazygames.ps1"
+  },
+  "keywords": [
+    "phaser",
+    "metroidvania",
+    "html5",
+    "typescript",
+    "pixel-art",
+    "dark-fantasy"
+  ],
+  "license": "UNLICENSED",
+  "dependencies": {
+    "phaser": "4.3.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.0",
+    "@types/node": "^26.6.12",
+    "jsdom": "^31.2.0",
+    "playwright": "^1.66.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.2",
+    "vitest": "^5.1.2"
+  }
+}
